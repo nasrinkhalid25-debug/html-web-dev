@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Animal Safari</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+    <style>
+        .safari-slide {
+            text-align: center;
+            padding: 100px;
+            min-height: 300px;
+        }
+
+        .slide-dessert {
+            background-color: darkgoldenrod;
+        }
+
+        .slide-ocean {
+            background-color: lightseagreen;
+        }
+
+        .slide-forest {
+            background-color: green;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- TOPIC: SAFARI CAROUSEL -->
+
+    <div id="safariCarousel" class="carousel slide" data-ride="carousel">
+
+        <!-- Carousel Indicators -->
+        <ol class="carousel-indicators">
+
+            <li data-target="#safariCarousel"
+                data-slide-to="0" class="active"></li>
+
+            <li data-target="#safariCarousel"
+                data-slide-to="1"></li>
+
+            <li data-target="#safariCarousel"
+                data-slide-to="2"></li>
+
+        </ol>
+
+        <!-- Carousel Inner -->
+        <div class="carousel-inner">
+
+            <div class="carousel-item active safari-slide slide-forest">
+                <h1>Forest</h1>
+            </div>
+
+            <div class="carousel-item safari-slide slide-ocean">
+                <h1>Ocean</h1>
+            </div>
+
+            <div class="carousel-item safari-slide slide-dessert">
+                <h1>Dessert</h1>
+            </div>
+
+        </div>
+
+        <!-- Previous Button -->
+        <a class="carousel-control-prev"
+           href="#safariCarousel"
+           role="button"
+           data-slide="prev">
+
+            <span class="carousel-control-prev-icon"></span>
+
+        </a>
+
+        <!-- Next Button -->
+        <a class="carousel-control-next"
+           href="#safariCarousel"
+           role="button"
+           data-slide="next">
+
+            <span class="carousel-control-next-icon"></span>
+
+        </a>
+
+    </div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+
+</body>
+</html>
