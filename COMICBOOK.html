@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Digital comic book</title>
+        <style>
+            body {
+background-color: lavender;
+text-align: center;
+font-family: Arial;
+            }
+            .comic {
+display: flex;
+background-color: thistle;
+gap: 15px;
+justify-content: center;
+margin: 30px;
+            }
+
+            .card {
+background-color: rgb(242, 114, 114);
+margin: 10px;                   
+padding: 15px;
+height: 250px;
+width: 220px;
+border: 2px solid purple;
+            }
+        </style>
+ </head>
+
+    <body>
+        <h1>My digital comic book</h1>
+
+        <div class="comic">
+
+            <div class="card">
+                <h2 id="dialogue1">IS THAT A SNOWBALL?</h2>
+                <img id="scene1" src="image.jpg" height="100">
+            </div>
+
+            <div class="card">
+                <h2 id="dialogue2">IT'S A SNOW HAIR BALL.</h2>
+                <img id="scene2" src="./image2.jpg" height="100">
+            </div>
+
+            <div class="card">
+                <h2 id="dialogue3">OH...</h2>
+                <img id="scene3" src="./image3.jpg" height="100">
+            </div>
+<script src="comic book.js"></script>
+        </div>
+    </body>
+</html>
